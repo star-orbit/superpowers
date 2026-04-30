@@ -1,0 +1,26 @@
+{
+  "name": "sp-zh",
+  "displayName": "Sp-zh",
+  "description": "核心 skills 库（简体中文）：TDD、systematic debugging、协作与交付流程（Superpowers 本地汉化副本）",
+  "version": "5.0.7+local.zh",
+  "author": {
+    "name": "Jesse Vincent",
+    "email": "jesse@fsck.com"
+  },
+  "homepage": "https://github.com/obra/superpowers",
+  "repository": "https://github.com/obra/superpowers",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "tdd",
+    "debugging",
+    "collaboration",
+    "best-practices",
+    "workflows",
+    "chinese"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/",
+  "commands": "./commands/",
+  "hooks": "./hooks/hooks-cursor.json"
+}
