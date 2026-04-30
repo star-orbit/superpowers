@@ -1,0 +1,45 @@
+{
+  "name": "sp-zh",
+  "version": "5.0.7+local.zh",
+  "description": "面向 coding agents 的技能框架与交付方法论（简体中文）：planning、TDD、debugging、协作与收尾流程（Superpowers 本地汉化副本）。",
+  "author": {
+    "name": "Jesse Vincent",
+    "email": "jesse@fsck.com",
+    "url": "https://github.com/obra"
+  },
+  "homepage": "https://github.com/obra/superpowers",
+  "repository": "https://github.com/obra/superpowers",
+  "license": "MIT",
+  "keywords": [
+    "brainstorming",
+    "subagent-driven-development",
+    "skills",
+    "planning",
+    "tdd",
+    "debugging",
+    "code-review",
+    "workflow",
+    "chinese"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Sp-zh",
+    "shortDescription": "面向 coding agents 的 planning、TDD、debugging 与交付流程（中文提示）",
+    "longDescription": "使用 Sp-zh 引导 agent：brainstorming、编写 implementation plan、TDD、systematic debugging、并行 subagent、code review，以及收尾分支。内容为 Superpowers skills 的简体中文副本。",
+    "developerName": "Jesse Vincent",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "我有一个想做的功能想法，想先厘清需求和设计。",
+      "我们想给这个项目加一个功能。"
+    ],
+    "brandColor": "#F59E0B",
+    "composerIcon": "./assets/superpowers-small.svg",
+    "logo": "./assets/app-icon.png",
+    "screenshots": []
+  }
+}

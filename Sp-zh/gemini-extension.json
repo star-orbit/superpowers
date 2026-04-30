@@ -1,0 +1,6 @@
+{
+  "name": "sp-zh",
+  "description": "核心 skills 库（简体中文）：TDD、systematic debugging、协作模式与实践技巧（Superpowers 本地汉化副本）",
+  "version": "5.0.7+local.zh",
+  "contextFileName": "GEMINI.md"
+}
